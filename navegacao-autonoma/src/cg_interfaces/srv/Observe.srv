@@ -1,0 +1,4 @@
+# Atomic local sensor snapshot. No map or target coordinates are exposed.
+---
+bool ready
+cg_interfaces/RobotSensors sensors

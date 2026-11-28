@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "neighbor_order": [
+    "up",
+    "down",
+    "left",
+    "right"
+  ],
+  "map": [
+    [
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b"
+    ],
+    [
+      "b",
+      "r",
+      "f",
+      "b",
+      "f",
+      "t",
+      "b"
+    ],
+    [
+      "b",
+      "f",
+      "f",
+      "b",
+      "f",
+      "f",
+      "b"
+    ],
+    [
+      "b",
+      "f",
+      "f",
+      "b",
+      "f",
+      "f",
+      "b"
+    ],
+    [
+      "b",
+      "f",
+      "f",
+      "b",
+      "f",
+      "f",
+      "b"
+    ],
+    [
+      "b",
+      "f",
+      "f",
+      "b",
+      "f",
+      "f",
+      "b"
+    ],
+    [
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b",
+      "b"
+    ]
+  ],
+  "start": [
+    1,
+    1
+  ],
+  "target": [
+    1,
+    5
+  ],
+  "path": null,
+  "distance": null,
+  "status": "unreachable",
+  "execution_backend": "headless"
+}

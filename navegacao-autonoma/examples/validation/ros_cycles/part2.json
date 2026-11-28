@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "neighbor_order": [
+    "up",
+    "down",
+    "left",
+    "right"
+  ],
+  "start": [
+    0,
+    0
+  ],
+  "target": [
+    4,
+    4
+  ],
+  "path": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "distance": 8,
+  "exploration_moves": 38,
+  "visited_count": 20,
+  "status": "reached",
+  "comparison": {
+    "reference_consistent": true,
+    "observed_cells_match_reference": true,
+    "target_matches": true,
+    "route_valid": true,
+    "same_route": true,
+    "same_distance": true,
+    "reference_distance": 8,
+    "passed": true
+  },
+  "execution_backend": "ros",
+  "full_map_reads_during_part2": 0
+}

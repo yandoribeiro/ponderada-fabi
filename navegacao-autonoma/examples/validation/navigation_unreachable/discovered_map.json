@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "coordinate_system": "relative_to_start",
+  "start": [
+    0,
+    0
+  ],
+  "target": null,
+  "grid_origin": [
+    -1,
+    -1
+  ],
+  "map": [
+    [
+      "b",
+      "b",
+      "b",
+      "b"
+    ],
+    [
+      "b",
+      "f",
+      "f",
+      "b"
+    ],
+    [
+      "b",
+      "f",
+      "f",
+      "b"
+    ],
+    [
+      "b",
+      "f",
+      "f",
+      "b"
+    ],
+    [
+      "b",
+      "f",
+      "f",
+      "b"
+    ],
+    [
+      "b",
+      "f",
+      "f",
+      "b"
+    ],
+    [
+      "b",
+      "b",
+      "b",
+      "b"
+    ]
+  ],
+  "cells": [
+    {
+      "position": [
+        -1,
+        -1
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        -1,
+        0
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        -1,
+        1
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        -1,
+        2
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        0,
+        -1
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        0,
+        0
+      ],
+      "value": "f"
+    },
+    {
+      "position": [
+        0,
+        1
+      ],
+      "value": "f"
+    },
+    {
+      "position": [
+        0,
+        2
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        1,
+        -1
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        1,
+        0
+      ],
+      "value": "f"
+    },
+    {
+      "position": [
+        1,
+        1
+      ],
+      "value": "f"
+    },
+    {
+      "position": [
+        1,
+        2
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        2,
+        -1
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        2,
+        0
+      ],
+      "value": "f"
+    },
+    {
+      "position": [
+        2,
+        1
+      ],
+      "value": "f"
+    },
+    {
+      "position": [
+        2,
+        2
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        3,
+        -1
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        3,
+        0
+      ],
+      "value": "f"
+    },
+    {
+      "position": [
+        3,
+        1
+      ],
+      "value": "f"
+    },
+    {
+      "position": [
+        3,
+        2
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        4,
+        -1
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        4,
+        0
+      ],
+      "value": "f"
+    },
+    {
+      "position": [
+        4,
+        1
+      ],
+      "value": "f"
+    },
+    {
+      "position": [
+        4,
+        2
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        5,
+        -1
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        5,
+        0
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        5,
+        1
+      ],
+      "value": "b"
+    },
+    {
+      "position": [
+        5,
+        2
+      ],
+      "value": "b"
+    }
+  ],
+  "visited_count": 10,
+  "exploration_moves": 18,
+  "trace": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ]
+}

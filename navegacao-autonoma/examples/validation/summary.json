@@ -1,0 +1,37 @@
+{
+  "execution_backend": "headless",
+  "live_ros_validated": false,
+  "maps": [
+    {
+      "map": "navigation_cycles.csv",
+      "status": "reached",
+      "part1_distance": 8,
+      "part2_distance": 8,
+      "exploration_moves": 38,
+      "visited_count": 20,
+      "full_map_reads_during_part2": 0,
+      "comparison_passed": true
+    },
+    {
+      "map": "navigation_dead_ends.csv",
+      "status": "reached",
+      "part1_distance": 8,
+      "part2_distance": 8,
+      "exploration_moves": 60,
+      "visited_count": 31,
+      "full_map_reads_during_part2": 0,
+      "comparison_passed": true
+    },
+    {
+      "map": "navigation_unreachable.csv",
+      "status": "unreachable",
+      "part1_distance": null,
+      "part2_distance": null,
+      "exploration_moves": 18,
+      "visited_count": 10,
+      "full_map_reads_during_part2": 0,
+      "comparison_passed": true
+    }
+  ],
+  "passed": true
+}
